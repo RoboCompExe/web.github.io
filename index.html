@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <link rel="icon" href="images/demo/robo.png">
+  <title>ROBOCOMP.EXE</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ROBOCOMP.EXE — We Serve All You Need</title>
+  <meta name="description" content="You fully own your data and social network for your friends without the fear of third-party ban or censorship. Powered by Nostr protocol." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Ambient Background Glows -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-orb orb-1" aria-hidden="true"></div>
+  <div class="bg-orb orb-2" aria-hidden="true"></div>
+
+  <!-- Navigation Header -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="brand" aria-label="Nexusmind Home">
+      <span class="brand-icon">
+  <img src="images/demo/robo.png" alt="ROBOCOMP.EXE Icon" width="32" height="32" style="display: block; object-fit: contain;" />
+</span>
+<span class="brand-text">ROBOCOMP.EXE</span>  
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Main Navigation">
+        <a href="#advantages" class="nav-link">Advantages</a>
+        <a href="#tokenomics" class="nav-link">Tokenomics</a>
+        <a href="#roadmap" class="nav-link">Roadmap</a>
+        <button type="button" class="nav-link nav-btn-link" data-open-docs>Docs</button>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="btn btn-primary btn-glow" data-open-app>
+          <span class="pulse-dot"></span>
+          See All
+        </button>
+        <button type="button" class="mobile-menu-toggle" id="mobileMenuBtn" aria-label="Toggle Menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="home">
+    <!-- Hero Section -->
+    <section class="hero">
+      <canvas id="networkCanvas" class="hero-canvas" aria-hidden="true"></canvas>
+      <div class="container hero-container">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <span class="badge-dot"></span>
+            <span>Digital Product Branding</span>
+            <span class="badge-dot"></span>
+            <span>Programmer-Professional</span>
+          </div>
+          <h1 class="hero-title">
+            Experience true <span class="gradient-text">which is We Can do</span> anything
+          </h1>
+          <p class="hero-subtitle">
+          </p>
+          <div class="hero-cta-group">
+            <button type="button" class="btn btn-primary btn-lg btn-glow" data-open-app>
+              Read More
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 12h14"></path>
+                <path d="m12 5 7 7-7 7"></path>
+              </svg>
+            </button>
+            <button type="button" class="btn btn-secondary btn-lg" data-open-docs>
+              Read Documentation
+            </button>
+          </div>
+
+          <div class="hero-metrics">
+            <div class="metric-item">
+              <span class="metric-value">100%</span>
+              <span class="metric-label">Worked as Professionalist</span>
+            </div>
+            <div class="metric-divider"></div>
+            <div class="metric-item">
+              <span class="metric-value">0</span>
+              <span class="metric-label">Mistake</span>
+            </div>
+            <div class="metric-divider"></div>
+            <div class="metric-item">
+              <span class="metric-value">Consult</span>
+              <span class="metric-label">We can discuss everything</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Hero Node Visualizer Card -->
+        <div class="hero-visual">
+          <div class="node-card glass-card">
+            <div class="node-card-header">
+              <div class="window-dots">
+                <span class="dot red"></span>
+                <span class="dot yellow"></span>
+                <span class="dot green"></span>
+              </div>
+              <span class="node-status">
+                <span class="status-indicator online"></span>
+                To Payment Connected • Crypto / Cardless
+              </span>
+            </div>
+            <div class="node-card-body">
+              <div class="relay-pill-row">
+                <span class="relay-tag">none</span>
+                <span class="relay-tag">none</span>
+                <span class="relay-tag">none</span>
+              </div>
+              <div class="sample-event">
+                <div class="event-meta">
+                  <div class="avatar-circle">RC</div>
+                  <div>
+                    <div class="event-author">BTC / BITCOIN ADDRES<span class="trusted-badge">✓ Trusted</span></div>
+                    <div class="event-pubkey">1Hsmczygfm4tMrvL6cts773HgXpcKXxUa5</div>
+                  </div>
+                  <button
+    class="event-reward"
+    onclick="navigator.clipboard.writeText('1Hsmczygfm4tMrvL6cts773HgXpcKXxUa5')"
+>
+    Copy
+</button>
+                </div>
+                <p class="event-text">
+                Integrated Technology, Engineering, Documentation & Creative Solutions
+
+Providing a wide range of professional services in the fields of information technology, software development, electronics, robotics, digital administration, and multimedia, tailored to the needs of individuals, educational institutions, and businesses.
+                </p>
+                <div class="event-tags">
+                  <span>#technology</span>
+                  <span>#digital</span>
+                  <span>#creative</span>
+                </div>
+              </div>
+              <div class="node-card-footer">
+                <span>Cryptographically Signed (secp256k1)</span>
+                <button type="button" class="mini-launch-btn" data-open-app>Try Interactive Client →</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Advantages Section -->
+    <section class="section" id="advantages">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Why ROBOCOMP.EXE</span>
+          <h2 class="section-title">Advantages</h2>
+          <p class="section-desc">
+          We work as professionals, handling everything with full responsibility to ensure that a relationship built on trust remains as well-connected as 5G.</p>
+        </div>
+
+        <div class="advantages-grid">
+          <!-- Card 1: Data Ownership -->
+          <article class="glass-card advantage-card">
+            <div class="card-icon cyan">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+              </svg>
+            </div>
+            <h3>Programming & Application Development</h3>
+            <p>
+            Software development services focused on creating applications, websites, databases, and digital security systems tailored to user needs.</p>
+            <p>
+  Scope of Services:
+  <br>• System Development
+  <br>• Website Development
+  <br>• Database Development
+  <br>• Application Development
+  <br>• Security System Development
+</p>
+          </article>
+
+          <!-- Card 2: Decentralized Network -->
+          <article class="glass-card advantage-card">
+            <div class="card-icon indigo">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="5" r="3"></circle>
+                <circle cx="5" cy="19" r="3"></circle>
+                <circle cx="19" cy="19" r="3"></circle>
+                <line x1="10.5" y1="7.5" x2="6.5" y2="16.5"></line>
+                <line x1="13.5" y1="7.5" x2="17.5" y2="16.5"></line>
+                <line x1="8" y1="19" x2="16" y2="19"></line>
+              </svg>
+            </div>
+            <h3>Software Service & Maintenance</h3>
+            <p>
+            Software maintenance and repair services to keep applications and systems running well, stable, and aligned with user needs.</p>
+             <p>
+  Scope of Services:
+  <br>• Bug Fixing
+  <br>• Software Update
+  <br>• System Optimazation
+  <br>• Compatibility Adjustment
+  <br>• Software Troubleshooting
+</p>
+          </article>
+
+          <!-- Card 3: Enhanced Privacy -->
+          <article class="glass-card advantage-card">
+            <div class="card-icon purple">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                <path d="m9 12 2 2 4-4"></path>
+              </svg>
+            </div>
+            <h3>Hardware Service & Repair</h3>
+            <p>
+            Inspection, maintenance, and repair services for electronic hardware, specifically computer equipment and gadgets.
+          </p>
+          <p>
+  Scope of Services:
+  <br>• Smartphone Repair
+  <br>• Computer & Laptop Repair
+  <br>• Hardware Troubleshooting
+  <br>• Component Replacement
+  <br>• Hardware Maintenance
+</p>
+          </article>
+
+          <!-- Card 4: Community-Driven -->
+          <article class="glass-card advantage-card">
+            <div class="card-icon emerald">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                <circle cx="9" cy="7" r="4"></circle>
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+              </svg>
+            </div>
+            <h3>Robotic Builder & Embedded System</h3>
+            <p>
+            Services for the design, development, programming, and assembly of robotic systems and microcontroller-based electronic devices, such as those using Arduino IDE and ESP32.
+          </p>
+                <p>
+  Scope of Services:
+  <br>• Robotic Design
+  <br>• Circuit Design
+  <br>• System Testing
+  <br>• IoT Prototyping
+  <br>• Robotic Assembly
+  <br>• Embedded Programming
+</p>
+          </article>
+
+          <!-- Card 5: Token-based Ecosystem -->
+          <article class="glass-card advantage-card advantage-card-wide">
+            <div class="card-icon amber">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="9"></circle>
+                <path d="M14.8 9A2 2 0 0 0 13 8h-2a2 2 0 0 0 0 4h2a2 2 0 0 1 0 4h-2a2 2 0 0 1-1.8-1"></path>
+                <path d="M12 6v2m0 8v2"></path>
+              </svg>
+            </div>
+            <div>
+              <h3>See More Services</h3>
+              <p>
+              Providing 21 types of integrated services, including software development, hardware repair, robotics, documentation, graphic design, networking, electronic security, data processing, digital marketing, administration, technology education, business digitalization, as well as technology consulting and solutions tailored to the needs of individuals, organizations, and companies.</p>
+            </div>
+          </article>
+        </div>
+
+        <!-- Core Pillar Strip -->
+        <div class="pillars-bar">
+          <div class="pillar-item">
+            <span class="pillar-icon">🛡️</span>
+            <div>
+              <strong>Security and Privacy</strong>
+              <span>End-to-end encrypted DMs & zero personal data harvesting</span>
+            </div>
+          </div>
+          <div class="pillar-item">
+            <span class="pillar-icon">⚡</span>
+            <div>
+              <strong>Easy-to-Use</strong>
+              <span>Clean web client with zero node-hosting setup required</span>
+            </div>
+          </div>
+          <div class="pillar-item">
+            <span class="pillar-icon">💎</span>
+            <div>
+              <strong>Social-to-Earn</strong>
+              <span>Earn services rewards automatically when you contribute</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tokenomics Section -->
+    <section class="section section-alt" id="tokenomics">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Contact</span>
+          <h2 class="section-title">-</h2>
+          <p class="section-desc tokenomics-lead">
+            ROBOCOMP.EXE aims to provide a platform for users to share and exchange ideas and information in a way that is secure, transparent, and free from censorship and control by a central authority, and provide users with more privacy and control over their data, as well as a more open and democratic platform for expression and communication.
+          </p>
+        </div>
+
+        <!-- Dual Token Overview Cards -->
+        <div class="tokens-overview-grid">
+          <div class="glass-card token-spec-card governance">
+            <div class="token-header">
+              <span class="token-symbol">WhatApp</span>
+              <span class="token-type-badge">Contact Person</span>
+            </div>
+            <p class="token-description">
+              <strong>You</strong> may reach out either as an individual or on behalf of an organization to proceed with the required services; you can contact us during <strong>24 hours</strong>.
+            </p>
+            <div class="token-meta-grid">
+              <a href="https://wa.me/62895411158468" target="_blank" rel="noopener noreferrer" class="token-meta-box" style="text-decoration: none; color: inherit;">
+  <span class="meta-k">Contact</span>
+  <span class="meta-v">WhatsApp</span>
+</a>
+<a href="https://wa.me/62895411158468" target="_blank" rel="noopener noreferrer" class="token-meta-box" style="text-decoration: none; color: inherit;">
+  <span class="meta-k">ID / 62</span>
+  <span class="meta-v">62895-4111-58468</span>
+</a>
+            </div>
+          </div>
+
+          <div class="glass-card token-spec-card utility">
+            <div class="token-header">
+              <span class="token-symbol">E-Mail</span>
+              <span class="token-type-badge utility-badge">Massage Corp</span>
+            </div>
+            <p class="token-description">
+              <strong>Used</strong> email for quick messaging so that it remains recorded in your personal history or the history of the company you<strong> manage </strong></p>
+            <div class="token-meta-grid">
+  <a href="mailto:robocomp.exe@gmail.com" class="token-meta-box" style="text-decoration: none; color: inherit;">
+    <span class="meta-k">E-Mail</span>
+    <span class="meta-v">Massage</span>
+  </a>
+  <a href="mailto:robocomp.exe@gmail.com" class="token-meta-box" style="text-decoration: none; color: inherit;">
+    <span class="meta-k">Google Mail</span>
+    <span class="meta-v">robocomp.exe@gmail.com</span>
+  </a>
+</div>
+          </div>
+        </div>
+
+        <!-- Interactive $NMD Distribution Chart & Breakdown -->
+        <div class="glass-card distribution-panel">
+          <div class="distribution-header">
+            <div>
+              <h3>Address of ROBOCOMP.EXE</h3>
+              <p>Bengkulu: <strong>Indonesia</strong> • POS: 38221</p>
+            </div>
+            <span class="interactive-hint">Hover or click in GMaps</span>
+          </div>
+
+          <div class="distribution-grid">
+            <div class="chart-wrapper" style="width: 100%; max-width: 440px; height: auto; aspect-ratio: auto;">
+  <iframe
+    src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d1990.539412114573!2d102.26468443976009!3d-3.793006385353101!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2s!5e0!3m2!1sid!2sid!4v1796281331375!5m2!1sid!2sid"
+    style="border: 0; width: 100%; height: 240px; border-radius: 12px; display: block; transform: none;"
+    allowfullscreen=""
+    loading="lazy"
+    referrerpolicy="strict-origin-when-cross-origin"
+    title="Lokasi Alamat">
+  </iframe>
+</div>
+
+            <div class="allocation-list" id="allocationList">
+              <!-- Populated & synced dynamically via script.js -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Roadmap Section -->
+    <section class="section" id="roadmap">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Protocol & Client Milestones</span>
+          <h2 class="section-title">Roadmap</h2>
+          <p class="section-desc">
+            Continuous engineering across Nostr protocol standards (NIP-08, NIP-12), resilient relay connections, and rich article authoring.
+          </p>
+        </div>
+
+        <!-- Roadmap Filter Controls -->
+        <div class="roadmap-controls">
+          <div class="filter-tabs" role="tablist" aria-label="Roadmap Categories">
+            <button type="button" class="filter-tab active" data-filter="all">All Milestones (14)</button>
+            <button type="button" class="filter-tab" data-filter="client">Web Client & Articles</button>
+            <button type="button" class="filter-tab" data-filter="relays">Relays & Trust Graph</button>
+            <button type="button" class="filter-tab" data-filter="nips">Search & NIP Standards</button>
+          </div>
+        </div>
+
+        <div class="roadmap-timeline" id="roadmapTimeline">
+          <!-- Rendered from exact 14 ROBOCOMP.EXE milestones in script.js -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <div class="footer-top">
+        <a href="#home" class="brand">
+         <span class="brand-icon">
+  <img src="images/demo/robo.png" alt="ROBOCOMP.EXE Icon" width="28" height="28" style="display: block; object-fit: contain;" />
+</span>
+<span class="brand-text">ROBOCOMP.EXE</span>
+        </a>
+
+        <nav class="footer-links" aria-label="Footer Navigation">
+          <a href="#home">Home</a>
+          <a href="#advantages">Advantages</a>
+          <a href="#tokenomics">Tokenomics</a>
+          <a href="#roadmap">Roadmap</a>
+          <button type="button" class="footer-link-btn" data-open-docs>Docs</button>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© ROBOCOMP.EXE since 2017</p>
+        <div class="footer-protocol-note">
+          <span>Powered by Nostr Open Protocol</span>
+          <span>•</span>
+          <button type="button" class="text-link" data-open-app>Open Web Client</button>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================================================================== -->
+  <!-- MODAL 1: INTERACTIVE ROBOCOMP.EXE NOSTR WEB CLIENT ("Launch Application") -->
+  <!-- ===================================================================== -->
+  <div class="modal-backdrop" id="appModal" aria-hidden="true">
+    <div class="app-shell" role="dialog" aria-modal="true" aria-labelledby="appModalTitle">
+      <!-- App Top Toolbar -->
+      <div class="app-topbar">
+        <div class="app-brand-group">
+          <span class="app-logo-dot"></span>
+          <strong id="appModalTitle">ROBOCOMP.EXE Nostr Client</strong>
+          <span class="app-badge">v2.6 • NIP-01 / NIP-08 / NIP-12</span>
+        </div>
+
+        <div class="app-search-box">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input type="text" id="appGlobalSearch" placeholder="Search profiles, messages, subjects, pubkeys, #tags (Press /)..." />
+          <select id="nip12TagFilter" title="NIP-12 Single-Letter Tag Query">
+            <option value="">NIP-12 Tag: All</option>
+            <option value="t">#t (Topic)</option>
+            <option value="p">#p (Pubkey)</option>
+            <option value="e">#e (Event Ref)</option>
+            <option value="r">#r (Relay URL)</option>
+          </select>
+        </div>
+
+        <div class="app-wallet-pill" title="Earned via Social-to-Earn contributions">
+          <span>Earned:</span>
+          <strong id="unmdBalance">120 $UNMD</strong>
+        </div>
+
+        <div class="app-topbar-actions">
+          <button type="button" class="icon-btn" id="shortcutsHelpBtn" title="Keyboard Shortcuts (?)">⌨️</button>
+          <button type="button" class="icon-btn close-modal-btn" data-close-modals aria-label="Close Application">✕</button>
+        </div>
+      </div>
+
+      <!-- App 3-Column Workspace -->
+      <div class="app-workspace">
+        <!-- Left Sidebar: Navigation, Relays & Trusted Users -->
+        <aside class="app-sidebar">
+          <div class="app-nav-tabs">
+            <button type="button" class="app-tab active" data-app-view="articles">📰 Article Tree</button>
+            <button type="button" class="app-tab" data-app-view="dms">🔒 Encrypted DMs</button>
+            <button type="button" class="app-tab" data-app-view="remembered">🔖 Remembered (<span id="rememberedCount">1</span>)</button>
+          </div>
+
+          <!-- Trusted Users Section (Implements Show Trusted Users & Un-trust) -->
+          <div class="sidebar-panel">
+            <div class="sidebar-panel-header">
+              <h4>Trusted Users</h4>
+              <span class="mini-pill" id="trustedCount">3</span>
+            </div>
+            <ul class="trusted-list" id="trustedUsersList"></ul>
+          </div>
+
+          <!-- Persistent Relays with Exponential Backoff Retry -->
+          <div class="sidebar-panel">
+            <div class="sidebar-panel-header">
+              <h4>Connected Relays</h4>
+              <button type="button" class="mini-action-btn" id="simulateDropBtn" title="Test Exponential Backoff Auto-Reconnect">Simulate Drop</button>
+            </div>
+            <ul class="relay-status-list" id="relayStatusList"></ul>
+            <div class="recommended-relays-box" id="recommendedRelaysBox"></div>
+          </div>
+        </aside>
+
+        <!-- Center Column: Article Header Tree / DM Thread -->
+        <section class="app-feed-column">
+          <div class="feed-header">
+            <h3 id="feedViewTitle">Article Header Tree</h3>
+            <span class="feed-hint">Right-click any event for NIP-08 "Insert Reference"</span>
+          </div>
+          <div class="feed-list" id="appFeedList"></div>
+        </section>
+
+        <!-- Right Column: Article Reader & Markdown Composer -->
+        <section class="app-detail-column">
+          <!-- Selected Article Reader -->
+          <div class="article-reader" id="articleReader"></div>
+
+          <!-- Markdown Article Composer -->
+          <div class="article-composer">
+            <div class="composer-header">
+              <strong>Publish Markdown Article</strong>
+              <span class="reward-hint">+25 $UNMD per post</span>
+            </div>
+            <input type="text" id="composerSubject" placeholder="Article Subject / Title..." />
+            <textarea id="composerBody" rows="4" placeholder="Write using Markdown (**bold**, *italic*, `code`) or right-click an event to insert a NIP-08 reference..."></textarea>
+            <div class="composer-footer">
+              <input type="text" id="composerTags" placeholder="Tags (e.g. nostr, freedom)" />
+              <button type="button" class="btn btn-primary btn-sm" id="publishArticleBtn">Publish Event</button>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- Custom Right-Click Context Menu for NIP-08 & Trust -->
+      <div class="context-menu" id="eventContextMenu" role="menu">
+        <button type="button" class="context-item" id="ctxInsertRef">📌 Insert Reference (NIP-08)</button>
+        <button type="button" class="context-item" id="ctxToggleTrust">🛡️ Toggle Trust / Un-trust Author</button>
+        <button type="button" class="context-item" id="ctxRememberEvent">🔖 Remember Article</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- MODAL 2: DOCUMENTATION MODAL ("Docs")                                 -->
+  <!-- ===================================================================== -->
+  <div class="modal-backdrop" id="docsModal" aria-hidden="true">
+    <div class="docs-dialog glass-card" role="dialog" aria-modal="true" aria-labelledby="docsModalTitle">
+      <div class="docs-header">
+        <div>
+          <span class="section-eyebrow">Protocol Reference</span>
+          <h2 id="docsModalTitle">ROBOCOMP.EXE Documentation</h2>
+        </div>
+        <button type="button" class="icon-btn" data-close-modals aria-label="Close Documentation">✕</button>
+      </div>
+
+      <div class="docs-body">
+        <div class="doc-block">
+          <h3>1. Decentralized Nostr Architecture</h3>
+          <p>
+            ROBOCOMP.EXE is built on open internet protocols (Nostr — Notes and Other Stuff Transmitted by Relays). Instead of storing posts on a centralized corporate database, signed cryptographic events are broadcast across multiple independent relays. Users retain full ownership of their keypairs and social graph.
+          </p>
+        </div>
+
+        <div class="doc-block">
+          <h3>2. Supported NIPs & Client Capabilities</h3>
+          <ul>
+            <li><strong>NIP-01 (Basic Protocol Flow):</strong> Signed JSON events, public key identities, and multi-relay publishing/subscription.</li>
+            <li><strong>NIP-04 (Encrypted Direct Messages):</strong> End-to-end encrypted peer-to-peer messaging between public keys.</li>
+            <li><strong>NIP-08 (Handling Mentions):</strong> Right-click any event in the Article Header Tree and choose <em>"Insert Reference"</em> to cite events cleanly.</li>
+            <li><strong>NIP-12 (Generic Tag Queries):</strong> Query any single-letter tag (<code>#t</code>, <code>#p</code>, <code>#e</code>, <code>#r</code>) directly across connected relays.</li>
+            <li><strong>Resilient Relay Engine:</strong> Permanently connected relays automatically restart on disconnection using an exponential backoff retry algorithm, while importing relay recommendations from trusted users.</li>
+          </ul>
+        </div>
+
+        <div class="doc-block">
+          <h3>3. Dual-Tokenomics ($NMD & $UNMD)</h3>
+          <ul>
+            <li><strong>$NMD (Governance — 100,000,000 Fixed Supply):</strong> 40% Community treasury, 20% Community operations, 20% Ecosystem, 10% Core development, 10% Early contributors.</li>
+            <li><strong>$UNMD (Utility — 1,000,000,000 Fixed Supply):</strong> Earned directly by users through Social-to-Earn contributions on the platform.</li>
+          </ul>
+        </div>
+
+        <div class="doc-block">
+          <h3>4. Keyboard Shortcuts (Web Client)</h3>
+          <div class="shortcut-grid">
+            <div><kbd>/</kbd> Focus global search</div>
+            <div><kbd>N</kbd> Focus new article composer</div>
+            <div><kbd>?</kbd> Show shortcut cheat sheet</div>
+            <div><kbd>Esc</kbd> Close active modal or menu</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
